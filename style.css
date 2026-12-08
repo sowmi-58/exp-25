@@ -1,0 +1,95 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f5f3ff;
+}
+
+/* Header */
+header {
+    background-color: #30205c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation */
+nav {
+    background-color: #543b91;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Welcome */
+.welcome {
+    background-color: #a78bfa;
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+button {
+    background-color: #ed8247;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Events */
+.title {
+    text-align: center;
+    color: #30205c;
+}
+
+.events {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px #ccc;
+}
+
+.card h3 {
+    color: #543b91;
+}
+
+/* About */
+.about {
+    background-color: #e6ddff;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Footer */
+footer {
+    background-color: #30205c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .events {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
